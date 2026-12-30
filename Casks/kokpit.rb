@@ -1,6 +1,6 @@
 cask "kokpit" do
-  version "0.1.79"
-  sha256 "e51fc25c6154d5ebbb2fae71fd7d516f8dbc8074a55c60b29e9e97f937988247"
+  version "0.1.80"
+  sha256 "1293f544ae9590008143f2d0bb3e538615c616ea754aa14bff083c3500997d9a"
 
   url "https://github.com/imonursahin/kokpit/releases/download/v#{version}/Kokpit-#{version}-arm64.dmg"
   name "Kokpit"
